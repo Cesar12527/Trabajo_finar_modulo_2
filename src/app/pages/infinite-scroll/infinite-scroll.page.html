@@ -1,0 +1,21 @@
+<app-header [Titulo]="title"></app-header>
+
+<ion-content [fullscreen]="true">
+   <app-header-ios [titulo]="title"></app-header-ios>
+<ion-list>
+
+@for(item of data; track $index){
+  <ion-item>
+    <ion-label>Elemento{{$index+1}}</ion-label>
+  </ion-item>
+
+}
+
+</ion-list>
+
+<ion-infinite-scroll threshold="150%"  (ionInfinite)="cargarData($event)" [disabled]="estaHabilitado">
+  <ion-infinite-scroll-content loadingSpinner="dots" loadingText="Espere un momento">
+  </ion-infinite-scroll-content>
+</ion-infinite-scroll>
+
+  </ion-content>

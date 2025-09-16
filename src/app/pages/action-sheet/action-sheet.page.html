@@ -1,0 +1,9 @@
+<app-header Titulo="action sheet"></app-header>
+
+<ion-content [fullscreen]="true">
+  <app-header-ios titulo="ACTION SHEET"></app-header-ios>
+ <ion-button id="open-action-sheet">Abrir Action Sheet</ion-button>
+  <ion-action-sheet trigger="open-action-sheet" header="Acciones" [buttons]="actionSheetButtons"></ion-action-sheet>
+  <hr>
+<ion-button (click)="presentActionSheet()">Open</ion-button>
+</ion-content>

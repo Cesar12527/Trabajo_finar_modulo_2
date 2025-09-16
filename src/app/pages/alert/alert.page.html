@@ -1,0 +1,22 @@
+<app-header Titulo="alert"></app-header>
+
+<ion-content [fullscreen]="true">
+
+  <app-header-ios titulo="ALERT"></app-header-ios>
+
+  <ion-button id="present-alert">Alerta html</ion-button>
+  <ion-alert
+    trigger="present-alert"
+    header="Alerta"
+    subHeader="Probando alertas"
+    message="Mensaje de prueba"
+    [buttons]="alertButtons">
+  </ion-alert>
+
+  <hr>
+
+  <ion-button (click)="presentarAlerta()">Alerta controller</ion-button>
+  <hr>
+  <ion-button (c4lick)="abrirAlertaForm()">Alerta Form</ion-button>
+
+</ion-content>
